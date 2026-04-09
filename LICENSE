@@ -1,0 +1,55 @@
+MIT License - FraterLink
+Copyright (c) 2026 Christopher N. Mauricio
+
+Permissão é concedida, gratuitamente, a qualquer pessoa que obtenha uma cópia
+deste software e dos arquivos de documentação associados (o "Software"), para
+utilizar o Software sem restrições, incluindo, sem limitação, os direitos de
+usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender
+cópias do Software, e permitir que as pessoas a quem o Software é fornecido o
+façam, sujeito às seguintes condições:
+
+-------------------------------------------------------------------------------
+CONDIÇÕES OBRIGATÓRIAS DE ATRIBUIÇÃO (CRÉDITOS)
+-------------------------------------------------------------------------------
+
+1. ATRIBUIÇÃO OBRIGATÓRIA:
+   Qualquer uso, distribuição, reprodução (total ou parcial), adaptação ou
+   derivação deste Software DEVE conter, de forma clara e visível, o seguinte
+   crédito ao autor original:
+
+   "Este código foi originalmente desenvolvido por Christopher N. S. M. Mauricio
+   (github.com/ChristopherNicolasSMM) como parte do projeto FraterLink."
+
+2. REPRODUÇÃO PARCIAL:
+   Mesmo que apenas trechos, excertos ou partes deste Software sejam utilizados
+   em outro projeto, a atribuição ao autor original permanece obrigatória.
+
+3. INSPIRAÇÃO E ORIGEM:
+   Qualquer obra derivada, projeto inspirado ou software que utilize conceitos,
+   estruturas ou lógicas originadas deste Software DEVE mencionar em sua
+   documentação e/ou código-fonte:
+
+   "Inspirado no projeto FraterLink de Christopher N. S. M. Mauricio
+   (github.com/ChristopherNicolasSMM)."
+
+4. LOCAL DO CRÉDITO:
+   O crédito deve ser inserido em local de fácil localização, incluindo, mas não
+   se limitando a:
+   - Cabeçalho dos arquivos de código fonte (como comentário no topo)
+   - Seção "Sobre" ou "Créditos" da interface do aplicativo
+   - Arquivo LICENSE ou CREDITS distribuído junto com o software
+   - Documentação do projeto (README, documentação online)
+
+5. MANUTENÇÃO DO AVISO DE DIREITOS AUTORAIS:
+   O aviso de direitos autorais acima e esta permissão devem ser incluídos em
+   todas as cópias ou partes substanciais do Software.
+
+-------------------------------------------------------------------------------
+
+O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE QUALQUER
+TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, MAS NÃO SE LIMITANDO ÀS GARANTIAS DE
+COMERCIALIZAÇÃO, ADEQUAÇÃO A UM DETERMINADO FIM E NÃO VIOLAÇÃO. EM NENHUMA
+HIPÓTESE OS AUTORES OU TITULARES DOS DIREITOS AUTORAIS SERÃO RESPONSÁVEIS POR
+QUALQUER RECLAMAÇÃO, DANOS OU OUTRA RESPONSABILIDADE, SEJA EM AÇÃO DE CONTRATO,
+ATO ILÍCITO OU DE OUTRA FORMA, DECORRENTE DE, OU EM CONEXÃO COM O SOFTWARE OU
+OUTRO USO OU NEGOCIAÇÃO NO SOFTWARE.
